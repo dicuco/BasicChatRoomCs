@@ -1,0 +1,74 @@
+## Archivos de compilación
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Archivos de configuración específicos del usuario
+*.user
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+
+## Archivos de paquetes NuGet
+packages/
+*.nupkg
+
+## Archivos de Visual Studio
+.vs/
+*.csproj.user
+*.csproj.user.*
+*.csproj.user
+*.csproj.user.*
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+## Archivos de base de datos
+*.mdf
+*.ldf
+*.sdf
+
+## Archivos de logs
+logs/
+*.log
+*.txt.log
+
+## Archivos de publicación
+PublishScripts/
+PublishProfiles/
+*.publish.xml
+*.pubxml
+*.pubxml.user
+
+## Archivos temporales
+*.tmp
+*.temp
+*.tmp.*
+*.log
+*.tlog
+*.err
+*.sqlite
+*.db
+
+## Archivos específicos de IDEs
+/.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+## Archivos de pruebas
+TestResults/
+*.trx
+*.coverage
+
+## Librerías de terceros
+wwwroot/lib/
